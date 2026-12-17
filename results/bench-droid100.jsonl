@@ -1,0 +1,3 @@
+{"mode": "lance-block", "repo_id": "lerobot/droid_100", "batch_size": 32, "num_workers": 8, "block_size": 512, "warmup_s": 48.95, "samples_per_s": 205.3, "mean_episodes_per_batch": 14.2, "distinct_episodes_seen": 100, "peak_rss_gib": 4.85, "steps": 300}
+{"mode": "lance-global", "repo_id": "lerobot/droid_100", "batch_size": 32, "num_workers": 8, "block_size": null, "warmup_s": 14.77, "samples_per_s": 64.1, "mean_episodes_per_batch": 25.37, "distinct_episodes_seen": 100, "peak_rss_gib": 4.75, "steps": 300}
+{"mode": "lerobot-streaming", "repo_id": "lerobot/droid_100", "batch_size": 32, "num_workers": 8, "block_size": null, "warmup_s": 166.03, "samples_per_s": 2234.1, "mean_episodes_per_batch": 3.75, "distinct_episodes_seen": 44, "peak_rss_gib": 3.93, "steps": 300}

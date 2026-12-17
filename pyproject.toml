@@ -1,0 +1,27 @@
+[project]
+name = "lancedb-lerobot-policy-training"
+version = "0.1.0"
+description = "Train a LeRobot policy straight from S3 / the Hugging Face Hub with Lance: zero-copy MP4 reads and block shuffle."
+requires-python = ">=3.12"
+dependencies = [
+    "lerobot[dataset,training]>=0.7.1",
+    # PyPI 0.3.1 predates zero-copy (External Blob v2) conversion; pin main.
+    "lerobot-lancedb @ git+https://github.com/lancedb/lerobot-lancedb@7b09dd616347f91236570256a3972fd6360f19df",
+    # Block shuffle (block_size / window_blocks) ships in the 0.43 pre-releases.
+    "lancedb[pylance]==0.43.0b4",
+    "pylance==16.0.0b10",
+    "psutil>=6",
+]
+
+[tool.uv]
+package = false
+prerelease = "if-necessary"
+index-strategy = "unsafe-best-match"
+
+[[tool.uv.index]]
+name = "lancedb"
+url = "https://pypi.fury.io/lancedb/"
+
+[[tool.uv.index]]
+name = "lance-format"
+url = "https://pypi.fury.io/lance-format/"
